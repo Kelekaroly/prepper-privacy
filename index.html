@@ -34,7 +34,7 @@
 <main>
 <article>
   <h1>Adatvédelmi nyilatkozat</h1>
-  <p class="meta">Prepper – felkészültségi napló · azonosító: <code>io.github.kelekaroly.prepper</code><br>Hatály: 2026. október 15-től · frissítve: 2026. december 6.</p>
+  <p class="meta">Prepper – felkészültségi napló · azonosító: <code>io.github.kelekaroly.prepper</code><br>Hatály: 2026. október 15-től · frissítve: 2026. december 23. (1.1.0)</p>
 
   <p class="lead">A Prepper nem gyűjt, nem tárol és nem küld el rólad semmilyen adatot. Minden, amit felviszel, csak a saját eszközödön marad.</p>
 
@@ -43,7 +43,8 @@
   <ul>
     <li>háztartás adatai (létszám), készlet (tételek, mennyiségek, lejáratok),</li>
     <li>checklistek állapota,</li>
-    <li>családi terv: kontaktok (név, telefonszám), gyülekezési pontok (cím, koordináta), megjegyzések.</li>
+    <li>családi terv: kontaktok (név, telefonszám), gyülekezési pontok (cím, koordináta), megjegyzések,</li>
+    <li>családtagok (az 1.1.0-tól, nem kötelező): név, születési év, vércsoport, allergia, gyógyszer, krónikus betegség, értesítendő. Ezek egészségügyi adatok: csak a vészkártyához kellenek, és csak az eszközön tárolódnak.</li>
   </ul>
   <p>Ezeket a fejlesztő nem látja, szerverre nem kerülnek, harmadik félnek nem adjuk át.</p>
 
@@ -53,6 +54,7 @@
     <li><strong>Mozgásérzékelők (tájoló):</strong> a telefon irányának megállapításához, a nyíl megjelenítéséhez. Az adat nem kerül elmentésre.</li>
     <li><strong>Értesítések:</strong> a lejáró tételekre figyelmeztető emlékeztetők megjelenítéséhez. Az értesítéseket az eszköz ütemezi, szerver nem vesz részt benne.</li>
     <li><strong>Hálózat:</strong> az alkalmazás nem kér internet-hozzáférési engedélyt (az 1.0.10-es verziótól), így nem is tud adatot küldeni vagy fogadni. A „Megnyitás térképen” hivatkozásra koppintva a böngésző megnyitja az OpenStreetMap oldalát, és ekkor a kiválasztott gyülekezési pont koordinátája bekerül a webcímbe. Ez csak a te kezdeményezésedre történik, és az OpenStreetMap saját adatvédelmi szabályai vonatkoznak rá.</li>
+    <li><strong>Frissítésjelzés (az 1.1.0-tól):</strong> indításkor az alkalmazás megkérdezi a telefonon lévő Google Play áruházat, van-e újabb verzió. Ez az eszközön belül történik, a készletedből, kontaktjaidból vagy más adatodból semmit nem ad át. Magát az ellenőrzést a Google Play végzi, a saját adatkezelési szabályai szerint.</li>
   </ul>
 
   <h2>Ami nincs benne</h2>
@@ -60,10 +62,15 @@
 
   <h2>Mentés és törlés</h2>
   <ul>
-    <li>A Mentés fülön exportálhatod az adataidat egy fájlba, amelyet te tárolsz és kezelsz. Az import visszatölti őket.</li>
+    <li>A Beállításokban (⚙) exportálhatod az adataidat egy fájlba, amelyet te tárolsz és kezelsz. Az import visszatölti őket.</li>
     <li>Az alkalmazás eltávolításakor az eszközön tárolt adatai törlődnek, ezért az exportált fájlt érdemes megőrizni.</li>
-    <li>Az Android rendszer a készülék beállításaitól függően biztonsági másolatot készíthet az alkalmazás adatairól a saját Google-fiókodba. Ezt a rendszer kezeli, nem az alkalmazás.</li>
+    <li>A Beállításokban PDF-összesítőt is készíthetsz. A fájl az eszközön készül, és csak akkor kerül máshová, ha te mented el vagy megosztod.</li>
+    <li>A vészkártya QR-kódja az eszközön készül, és magukat az adatokat tartalmazza: bárki elolvashatja, aki leolvassa. A vészkártyák PDF-je és az exportált fájl titkosítatlan, és tartalmazza a családtagok adatait; csak te oszthatod meg.</li>
+    <li>Az 1.1.0-tól az alkalmazás adatai nem kerülnek bele az Android felhőalapú (Google-fiókos) biztonsági mentésébe. Új telefonra váltáskor a két készülék közötti közvetlen átvitel átviheti őket; ezt a rendszer kezeli. Elveszett telefon után csak a saját mentésfájlodból tudsz visszaállni.</li>
   </ul>
+
+  <h2>Termékadatok forrása</h2>
+  <p>A vonalkódos javaslatok az <a href="https://world.openfoodfacts.org">Open Food Facts</a> adatbázisából származnak, az appba csomagolva. A magyarított kivonat: <a href="termekek.tsv">termekek.tsv</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a> licenccel.</p>
 
   <h2>Gyerekek</h2>
   <p>Az alkalmazás nem gyerekeknek készült, és senkitől nem gyűjt adatot.</p>
